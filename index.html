@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7fafe">
+  <meta name="description" content="Ahavium — Indie mobile game studio. Petilium and Hexrhythm.">
+  <meta property="og:title" content="Ahavium — Games">
+  <meta property="og:description" content="Petilium &amp; Hexrhythm by Ahavium.">
+  <meta property="og:type" content="website">
+  <title>Ahavium — Games</title>
+  <link rel="icon" type="image/svg+xml" href="ahavium-brand/logo/ahavium-icon-color.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (() => {
+      try {
+        const saved = localStorage.getItem('ahavium-theme');
+        const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (saved === 'dark' || (!saved && prefersDark)) {
+          document.documentElement.dataset.theme = 'dark';
+        }
+      } catch (_) {}
+    })();
+  </script>
+</head>
+<body>
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top" aria-label="Ahavium">
+        <img src="ahavium-brand/logo/ahavium-horizontal-color.svg" alt="Ahavium">
+      </a>
+
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+        <a class="nav-cta" href="mailto:kvkomerfaruk@gmail.com">
+          <span>Contact</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17L17 7M7 7h10v10"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="studio-main wrap">
+    <section class="intro reveal">
+      <div class="intro-left">
+        <span class="eyebrow">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span>INDIE GAME STUDIO</span>
+        </span>
+        <h1>Games by <span>Ahavium.</span></h1>
+      </div>
+
+      <div class="filter-tabs" role="tablist" aria-label="Filter games">
+        <button class="filter-tab is-active" type="button" role="tab" aria-selected="true" data-filter="all">All</button>
+        <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="live">Live</button>
+        <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="upcoming">Soon</button>
+      </div>
+    </section>
+
+    <section class="games-grid" aria-label="Ahavium games">
+      <!-- PETILIUM -->
+      <article class="game-card reveal" data-status="live">
+        <div class="game-cover">
+          <img src="assets/petilium-cover.jpg" alt="Petilium">
+          <div class="cover-badges">
+            <span class="badge badge-live"><i aria-hidden="true"></i>Live</span>
+            <span class="badge badge-platform">Android</span>
+          </div>
+        </div>
+
+        <div class="game-body">
+          <div class="game-header">
+            <h2>Petilium</h2>
+            <p class="game-tagline">Cozy pet world.</p>
+          </div>
+
+          <div class="game-footer">
+            <a class="store-btn store-btn-live" href="https://play.google.com/store/apps/details?id=com.Ahavium.Petilium" target="_blank" rel="noopener">
+              <img src="assets/google-play-icon.svg" alt="" width="22" height="22">
+              <span class="store-btn-text">
+                <small>GET IT ON</small>
+                <b>Google Play</b>
+              </span>
+              <svg class="store-btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17L17 7M7 7h10v10"/>
+              </svg>
+            </a>
+
+            <a class="inline-link" href="Petilium/privacy-policy/">
+              <span>Privacy</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- HEXRHYTHM -->
+      <article class="game-card reveal" data-status="upcoming">
+        <div class="game-cover">
+          <img src="assets/hexrhythm-cover.jpg" alt="Hexrhythm">
+          <div class="cover-badges">
+            <span class="badge badge-soon"><i aria-hidden="true"></i>In Dev</span>
+            <span class="badge badge-platform">Android</span>
+          </div>
+        </div>
+
+        <div class="game-body">
+          <div class="game-header">
+            <h2>Hexrhythm</h2>
+            <p class="game-tagline">Hexagonal rhythm arcade.</p>
+          </div>
+
+          <div class="game-footer">
+            <span class="store-btn store-btn-soon" aria-disabled="true">
+              <img src="assets/google-play-icon.svg" alt="" width="22" height="22">
+              <span class="store-btn-text">
+                <small>GOOGLE PLAY</small>
+                <b>Coming Soon</b>
+              </span>
+            </span>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <img src="ahavium-brand/logo/ahavium-icon-color.svg" alt="Ahavium" width="26" height="26">
+        <span>© 2026 Ahavium</span>
+      </div>
+
+      <div class="footer-links">
+        <button class="footer-email copy-email" type="button" data-email="kvkomerfaruk@gmail.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2"/>
+            <path d="m22 7-10 6L2 7"/>
+          </svg>
+          <span>kvkomerfaruk@gmail.com</span>
+        </button>
+        <a href="https://play.google.com/store/apps/details?id=com.Ahavium.Petilium" target="_blank" rel="noopener">Google Play</a>
+        <a href="Petilium/privacy-policy/">Privacy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="theme.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
