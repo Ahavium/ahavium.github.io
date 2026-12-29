@@ -307,7 +307,7 @@ html[data-theme="dark"] .theme-toggle .icon-sun {
 
 .game-cover {
   position: relative;
-  aspect-ratio: 16 / 9;
+  aspect-ratio: 1024 / 500;
   overflow: hidden;
   background: var(--bg-subtle);
 }
@@ -387,15 +387,33 @@ html[data-theme="dark"] .theme-toggle .icon-sun {
   padding: 26px 28px 28px;
 }
 
+.game-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.game-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  object-fit: cover;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+  flex-shrink: 0;
+}
+
 .game-header h2 {
-  font-size: 28px;
+  font-size: 26px;
   font-weight: 800;
   letter-spacing: -0.025em;
+  line-height: 1.15;
 }
 
 .game-tagline {
-  margin: 6px 0 22px;
-  font-size: 15px;
+  margin: 4px 0 0;
+  font-size: 14.5px;
   color: var(--ink-secondary);
 }
 
@@ -606,9 +624,31 @@ html[data-theme="dark"] .theme-toggle .icon-sun {
   margin-bottom: 0;
 }
 
+.policy-card ul {
+  margin: 0 0 16px;
+  padding-left: 20px;
+  color: var(--ink-secondary);
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.policy-card li {
+  margin-bottom: 8px;
+}
+
+.policy-card li:last-child {
+  margin-bottom: 0;
+}
+
+.policy-card strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
 .policy-card a {
   color: var(--brand-deep);
   font-weight: 600;
+  word-break: break-word;
 }
 
 .policy-card a:hover {
