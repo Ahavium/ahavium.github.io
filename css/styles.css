@@ -746,7 +746,8 @@ html[data-theme="dark"] .theme-toggle .icon-sun {
   margin-bottom: 0;
 }
 
-.policy-card ul {
+.policy-card ul,
+.policy-card ol {
   margin: 0 0 16px;
   padding-left: 20px;
   color: var(--ink-secondary);

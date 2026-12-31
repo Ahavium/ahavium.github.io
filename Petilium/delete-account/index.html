@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7fafe">
+  <meta name="description" content="Account and data deletion instructions for Petilium, a mobile game developed by Ahavium.">
+  <title>Account &amp; Data Deletion — Petilium | Ahavium</title>
+  <link rel="icon" type="image/svg+xml" href="../../assets/brand/ahavium-icon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/styles.css">
+  <script>
+    (() => {
+      try {
+        const saved = localStorage.getItem('ahavium-theme');
+        const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (saved === 'dark' || (!saved && prefersDark)) {
+          document.documentElement.dataset.theme = 'dark';
+        }
+      } catch (_) {}
+    })();
+  </script>
+</head>
+<body>
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="../../index.html" aria-label="Ahavium home">
+        <img src="../../assets/brand/ahavium-logo.svg" alt="Ahavium">
+      </a>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+        <a class="nav-cta" href="../../index.html">
+          <span>Ahavium</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17L17 7M7 7h10v10"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap policy-page">
+    <span class="section-eyebrow">PETILIUM • ACCOUNT</span>
+    <h1>Account &amp; Data Deletion – Petilium</h1>
+    <p class="policy-updated">Developer: Ahavium • App: Petilium</p>
+
+    <article class="policy-card">
+      <h2>How to Request Account Deletion</h2>
+
+      <p><strong>Option 1 – In-App (Recommended):</strong></p>
+      <ol>
+        <li>Open Petilium on your device.</li>
+        <li>Go to <strong>Settings &gt; Account &gt; Delete Account</strong>.</li>
+        <li>Confirm the deletion request.</li>
+      </ol>
+
+      <p><strong>Option 2 – Via Email (If you uninstalled the app):</strong></p>
+      <ol>
+        <li>Send an email to <a href="mailto:ahavium@gmail.com?subject=Account%20Deletion%20Request%20-%20Petilium">ahavium@gmail.com</a>.</li>
+        <li>Use the subject line: <strong>Account Deletion Request - Petilium</strong>.</li>
+        <li>Include the email address or User ID associated with your account so we can locate and delete it.</li>
+      </ol>
+
+      <h2>Data That Will Be Deleted</h2>
+      <ul>
+        <li>Account credentials and authentication profile (User ID, email address, linked sign-in providers)</li>
+        <li>Cloud-saved game progress, scores, and user preferences</li>
+      </ul>
+
+      <h2>Data Retained &amp; Retention Period</h2>
+      <ul>
+        <li>All personal account and cloud save data is permanently deleted within 30 days of receiving a verified request.</li>
+        <li>Aggregated, anonymized analytics or crash logs (which cannot be linked back to your identity) and records required by applicable law (such as purchase/transaction records handled by Google Play) may be retained as required by law or platform policies.</li>
+      </ul>
+
+      <h2>Contact</h2>
+      <p>If you have any questions, contact us at <a href="mailto:ahavium@gmail.com">ahavium@gmail.com</a>.</p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <img src="../../assets/brand/ahavium-icon.svg" alt="Ahavium" width="26" height="26">
+        <span>© 2026 Ahavium</span>
+      </div>
+      <div class="footer-links">
+        <a href="../privacy-policy/">Privacy Policy</a>
+        <a href="../../index.html">Ahavium Home ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../js/theme.js"></script>
+</body>
+</html>
