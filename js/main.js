@@ -1,23 +1,90 @@
 (() => {
-  // Game filter tabs
-  const tabs = [...document.querySelectorAll('.filter-tab')];
-  const cards = [...document.querySelectorAll('.game-card')];
+  // Game Carousel
+  const stage = document.querySelector('.carousel-stage');
+  const cards = [...document.querySelectorAll('.carousel-stage .game-card')];
+  const dots = [...document.querySelectorAll('.carousel-dot')];
+  const currentEl = document.querySelector('.counter-current');
+  const totalEl = document.querySelector('.counter-total');
 
-  tabs.forEach((tab) => {
-    tab.addEventListener('click', () => {
-      const filter = tab.dataset.filter;
-      tabs.forEach((btn) => {
-        const active = btn === tab;
-        btn.classList.toggle('is-active', active);
-        btn.setAttribute('aria-selected', String(active));
+  if (stage && cards.length) {
+    let active = 0;
+    const total = cards.length;
+    if (totalEl) totalEl.textContent = String(total).padStart(2, '0');
+
+    const render = () => {
+      cards.forEach((card, index) => {
+        let offset = index - active;
+        if (offset > total / 2) offset -= total;
+        if (offset < -total / 2) offset += total;
+        card.dataset.position = String(offset);
+        card.setAttribute('aria-hidden', String(offset !== 0));
       });
 
-      cards.forEach((card) => {
-        const match = filter === 'all' || card.dataset.status === filter;
-        card.classList.toggle('is-hidden', !match);
+      dots.forEach((dot, index) => {
+        const isActive = index === active;
+        dot.classList.toggle('is-active', isActive);
+        dot.setAttribute('aria-selected', String(isActive));
+      });
+
+      if (currentEl) {
+        currentEl.textContent = String(active + 1).padStart(2, '0');
+      }
+    };
+
+    const go = (index) => {
+      active = ((index % total) + total) % total;
+      render();
+    };
+
+    document.querySelectorAll('.carousel-arrow').forEach((btn) => {
+      btn.addEventListener('click', () => go(active + Number(btn.dataset.dir)));
+    });
+
+    dots.forEach((dot) => {
+      dot.addEventListener('click', () => go(Number(dot.dataset.slide)));
+    });
+
+    cards.forEach((card, index) => {
+      card.addEventListener('click', (event) => {
+        if (index !== active) {
+          event.preventDefault();
+          go(index);
+        }
       });
     });
-  });
+
+    // Touch swipe support
+    let startX = 0;
+    let startY = 0;
+    stage.addEventListener(
+      'touchstart',
+      (event) => {
+        startX = event.touches[0].clientX;
+        startY = event.touches[0].clientY;
+      },
+      { passive: true }
+    );
+
+    stage.addEventListener(
+      'touchend',
+      (event) => {
+        const dx = event.changedTouches[0].clientX - startX;
+        const dy = event.changedTouches[0].clientY - startY;
+        if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) {
+          go(active + (dx < 0 ? 1 : -1));
+        }
+      },
+      { passive: true }
+    );
+
+    // Keyboard navigation
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'ArrowRight') go(active + 1);
+      if (event.key === 'ArrowLeft') go(active - 1);
+    });
+
+    render();
+  }
 
   // Copy email button
   const copyBtn = document.querySelector('.copy-email');
@@ -52,7 +119,7 @@
           }
         });
       },
-      { threshold: 0.1 }
+      { threshold: 0.08 }
     );
     revealEls.forEach((el) => observer.observe(el));
   } else {

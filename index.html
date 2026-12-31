@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f7fafe">
-  <meta name="description" content="Ahavium — Indie mobile game studio. Petilium and HexRhythm on Google Play.">
+  <meta name="description" content="Ahavium — Indie mobile game studio. Petilium, HexRhythm, and Check Out!.">
   <meta property="og:title" content="Ahavium — Games">
-  <meta property="og:description" content="Petilium &amp; HexRhythm by Ahavium.">
+  <meta property="og:description" content="Petilium, HexRhythm &amp; Check Out! by Ahavium.">
   <meta property="og:type" content="website">
   <title>Ahavium — Games</title>
   <link rel="icon" type="image/svg+xml" href="assets/brand/ahavium-icon.svg">
@@ -55,8 +55,8 @@
     </div>
   </header>
 
-  <main id="top" class="studio-main wrap">
-    <section class="intro reveal">
+  <main id="top" class="studio-main">
+    <section class="intro wrap reveal">
       <div class="intro-left">
         <span class="eyebrow">
           <span class="pulse-dot" aria-hidden="true"></span>
@@ -64,90 +64,155 @@
         </span>
         <h1>Games by <span>Ahavium.</span></h1>
       </div>
+      <div class="carousel-counter" aria-live="polite">
+        <span class="counter-current">01</span>
+        <span class="counter-sep">/</span>
+        <span class="counter-total">03</span>
+      </div>
     </section>
 
-    <section class="games-grid" aria-label="Ahavium games">
-      <!-- PETILIUM -->
-      <article class="game-card reveal" data-status="live">
-        <div class="game-cover">
-          <img src="assets/games/petilium-banner.png" alt="Petilium">
-          <div class="cover-badges">
-            <span class="badge badge-live"><i aria-hidden="true"></i>Live</span>
-            <span class="badge badge-platform">Android</span>
-          </div>
-        </div>
-
-        <div class="game-body">
-          <div class="game-header">
-            <img class="game-icon" src="assets/games/petilium-icon.png" alt="Petilium icon" width="56" height="56">
-            <div>
-              <h2>Petilium</h2>
-              <p class="game-tagline">Virtual pet &amp; puzzle.</p>
+    <section class="carousel-shell reveal" aria-label="Ahavium games">
+      <div class="carousel-stage">
+        <!-- PETILIUM -->
+        <article class="game-card" data-status="live" data-position="0">
+          <div class="game-cover">
+            <img src="assets/games/petilium-banner.png" alt="Petilium">
+            <div class="cover-badges">
+              <span class="badge badge-live"><i aria-hidden="true"></i>Live</span>
+              <span class="badge badge-platform">Android</span>
             </div>
           </div>
 
-          <div class="game-footer">
-            <a class="store-btn store-btn-live" href="https://play.google.com/store/apps/details?id=com.Ahavium.Petilium" target="_blank" rel="noopener">
-              <img src="assets/icons/google-play.svg" alt="" width="22" height="22">
-              <span class="store-btn-text">
-                <small>GET IT ON</small>
-                <b>Google Play</b>
-              </span>
-              <svg class="store-btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M7 17L17 7M7 7h10v10"/>
-              </svg>
-            </a>
+          <div class="game-body">
+            <div class="game-header">
+              <img class="game-icon" src="assets/games/petilium-icon.png" alt="Petilium icon" width="56" height="56">
+              <div>
+                <h2>Petilium</h2>
+                <p class="game-tagline">Virtual pet &amp; puzzle.</p>
+              </div>
+            </div>
 
-            <a class="inline-link" href="Petilium/privacy-policy/">
-              <span>Privacy</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M5 12h14M12 5l7 7-7 7"/>
-              </svg>
-            </a>
+            <div class="game-footer">
+              <a class="store-btn store-btn-live" href="https://play.google.com/store/apps/details?id=com.Ahavium.Petilium" target="_blank" rel="noopener">
+                <img src="assets/icons/google-play.svg" alt="" width="22" height="22">
+                <span class="store-btn-text">
+                  <small>GET IT ON</small>
+                  <b>Google Play</b>
+                </span>
+                <svg class="store-btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17L17 7M7 7h10v10"/>
+                </svg>
+              </a>
+
+              <a class="inline-link" href="Petilium/privacy-policy/">
+                <span>Privacy</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </a>
+            </div>
           </div>
-        </div>
-      </article>
+        </article>
 
-      <!-- HEXRHYTHM -->
-      <article class="game-card reveal" data-status="live">
-        <div class="game-cover">
-          <img src="assets/games/hexrhythm-banner.png" alt="HexRhythm">
-          <div class="cover-badges">
-            <span class="badge badge-live"><i aria-hidden="true"></i>Live</span>
-            <span class="badge badge-platform">Android</span>
-          </div>
-        </div>
-
-        <div class="game-body">
-          <div class="game-header">
-            <img class="game-icon" src="assets/games/hexrhythm-icon.png" alt="HexRhythm icon" width="56" height="56">
-            <div>
-              <h2>HexRhythm</h2>
-              <p class="game-tagline">Sci-fi rhythm survival.</p>
+        <!-- HEXRHYTHM -->
+        <article class="game-card" data-status="live" data-position="1">
+          <div class="game-cover">
+            <img src="assets/games/hexrhythm-banner.png" alt="HexRhythm">
+            <div class="cover-badges">
+              <span class="badge badge-live"><i aria-hidden="true"></i>Live</span>
+              <span class="badge badge-platform">Android</span>
             </div>
           </div>
 
-          <div class="game-footer">
-            <a class="store-btn store-btn-live" href="https://play.google.com/store/apps/details?id=com.Ahavium.hexrhythm" target="_blank" rel="noopener">
-              <img src="assets/icons/google-play.svg" alt="" width="22" height="22">
-              <span class="store-btn-text">
-                <small>GET IT ON</small>
-                <b>Google Play</b>
-              </span>
-              <svg class="store-btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M7 17L17 7M7 7h10v10"/>
-              </svg>
-            </a>
+          <div class="game-body">
+            <div class="game-header">
+              <img class="game-icon" src="assets/games/hexrhythm-icon.png" alt="HexRhythm icon" width="56" height="56">
+              <div>
+                <h2>HexRhythm</h2>
+                <p class="game-tagline">Sci-fi rhythm survival.</p>
+              </div>
+            </div>
 
-            <a class="inline-link" href="HexRhythm/privacy-policy/">
-              <span>Privacy</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M5 12h14M12 5l7 7-7 7"/>
-              </svg>
-            </a>
+            <div class="game-footer">
+              <a class="store-btn store-btn-live" href="https://play.google.com/store/apps/details?id=com.Ahavium.hexrhythm" target="_blank" rel="noopener">
+                <img src="assets/icons/google-play.svg" alt="" width="22" height="22">
+                <span class="store-btn-text">
+                  <small>GET IT ON</small>
+                  <b>Google Play</b>
+                </span>
+                <svg class="store-btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17L17 7M7 7h10v10"/>
+                </svg>
+              </a>
+
+              <a class="inline-link" href="HexRhythm/privacy-policy/">
+                <span>Privacy</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </a>
+            </div>
           </div>
+        </article>
+
+        <!-- CHECK OUT! -->
+        <article class="game-card" data-status="upcoming" data-position="-1">
+          <div class="game-cover">
+            <img src="assets/games/checkout-banner.jpg" alt="Check Out!">
+            <div class="cover-badges">
+              <span class="badge badge-soon"><i aria-hidden="true"></i>In Dev</span>
+              <span class="badge badge-platform">Mobile</span>
+            </div>
+          </div>
+
+          <div class="game-body">
+            <div class="game-header">
+              <img class="game-icon" src="assets/games/checkout-icon.jpg" alt="Check Out! icon" width="56" height="56">
+              <div>
+                <h2>Check Out!</h2>
+                <p class="game-tagline">Supermarket simulator.</p>
+              </div>
+            </div>
+
+            <div class="game-footer">
+              <span class="store-btn store-btn-soon" aria-disabled="true">
+                <img src="assets/icons/google-play.svg" alt="" width="22" height="22">
+                <span class="store-btn-text">
+                  <small>GOOGLE PLAY</small>
+                  <b>Coming Soon</b>
+                </span>
+              </span>
+
+              <a class="inline-link" href="CheckOut/privacy-policy/">
+                <span>Privacy</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="carousel-controls wrap">
+        <button class="carousel-arrow" type="button" data-dir="-1" aria-label="Previous game">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M19 12H5M12 19l-7-7 7-7"/>
+          </svg>
+        </button>
+
+        <div class="carousel-dots" role="tablist" aria-label="Select game">
+          <button class="carousel-dot is-active" type="button" role="tab" aria-selected="true" aria-label="Petilium" data-slide="0"></button>
+          <button class="carousel-dot" type="button" role="tab" aria-selected="false" aria-label="HexRhythm" data-slide="1"></button>
+          <button class="carousel-dot" type="button" role="tab" aria-selected="false" aria-label="Check Out!" data-slide="2"></button>
         </div>
-      </article>
+
+        <button class="carousel-arrow" type="button" data-dir="1" aria-label="Next game">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </button>
+      </div>
     </section>
   </main>
 
